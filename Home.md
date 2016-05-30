@@ -1,0 +1,5 @@
+Welcome to the chillcoding-at-the-beach.github.io wiki!
+
+- [page1](page1)
+- [./page1](./page1)
+- [/page1](/page1)
