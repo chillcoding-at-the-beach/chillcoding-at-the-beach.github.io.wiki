@@ -1,0 +1,6 @@
+- [page1](page1)
+- [./page1](./page1)
+- [/page1](/page1)
+- [ns/page2](ns/page2)
+- [./ns/page2](./ns/page2)
+- [/ns/page2](/ns/page2)
